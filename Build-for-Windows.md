@@ -119,6 +119,8 @@ Then build using:
 
     PATH=$(echo "$PATH" | sed -e 's/:\/mnt.*//g') # strip out problematic Windows %PATH% imported var
     cd largocoin/depends/
+    chmod +x config.guess
+    chmod +x config.sub
     make HOST=i686-w64-mingw32
     cd ..
     ./autogen.sh # not required when building from tarball
