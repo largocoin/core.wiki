@@ -160,21 +160,6 @@ These commands are accurate as of LARGO Core version '''v3.0.6'''.
 | &nbsp; || -zapwallettxes=&lt;mode&gt; || Delete all wallet transactions and only recover those parts of the blockchain through -rescan on startup (1 = keep tx meta data e.g. account owner and payment request information, 2 = drop tx meta data)
 |-
 |-
-| colspan="3" | <br /> '''ZeroMQ notification options:'''
-|-
-| &nbsp; || -zmqpubhashblock=&lt;address&gt; || Enable publish hash block in &lt;address&gt;
-|-
-| &nbsp; || -zmqpubhashtx=&lt;address&gt; || Enable publish hash transaction in &lt;address&gt;
-|-
-| &nbsp; || -zmqpubhashtxlock=&lt;address&gt; || Enable publish hash transaction (locked via SwiftX) in &lt;address&gt;
-|-
-| &nbsp; || -zmqpubrawblock=&lt;address&gt; || Enable publish raw block in &lt;address&gt;
-|-
-| &nbsp; || -zmqpubrawtx=&lt;address&gt; || Enable publish raw transaction in &lt;address&gt;
-|-
-| &nbsp; || -zmqpubrawtxlock=&lt;address&gt; || Enable publish raw transaction (locked via SwiftX) in &lt;address&gt;
-|-
-|-
 | colspan="3" | <br /> '''Debugging/Testing options:'''
 |-
 | &nbsp; || -debug=&lt;category&gt; || Output debugging information (default: 0, supplying &lt;category&gt; is optional). If &lt;category&gt; is not supplied, output all debugging information.&lt;category&gt; can be: addrman, alert, bench, coindb, db, lock, rand, rpc, selectcoins, tor, mempool, net, proxy, largo, (obfuscation, swiftx, masternode, mnpayments, mnbudget, zero), qt.
@@ -197,7 +182,7 @@ These commands are accurate as of LARGO Core version '''v3.0.6'''.
 |-
 | &nbsp; || -testnet || Use the test network
 |-
-| &nbsp; || -litemode=&lt;n&gt; || Disable all LARGO specific functionality (Masternodes, Zerocoin, SwiftX, Budgeting) (0-1, default: 0)
+| &nbsp; || -litemode=&lt;n&gt; || Disable all LARGO specific functionality (Masternodes, Budgeting) (0-1, default: 0)
 |-
 |-
 | colspan="3" | <br /> '''Staking options:'''
