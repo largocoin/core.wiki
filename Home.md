@@ -8,3 +8,6 @@ Welcome to the Largo Core Wiki!
 
 * [[Build for Windows]]
 * [[Build for Unix]]
+
+### Developers
+* [[API Calls List]]
