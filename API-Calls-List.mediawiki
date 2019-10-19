@@ -4,9 +4,9 @@ LARGO API call list (as of version 1.0.0)
 
 === Listing my LARGO addresses ===
 
-Listing the LARGO [[address|addresses]] in your wallet is easily done via ''listreceivedbyaddress''. It normally lists only addresses which already have received transactions, however you can list all the addresses by setting the first argument to 0, and the second one to true.
+Listing the LARGO addresses in your wallet is easily done via ''listreceivedbyaddress''. It normally lists only addresses which already have received transactions, however you can list all the addresses by setting the first argument to 0, and the second one to true.
 
-[[accounts explained|Accounts]] are used to organize addresses.
+Accounts are used to organize addresses.
 
 == Full list ==
 
@@ -290,7 +290,6 @@ See [https://github.com/bitcoin/bitcoin/blob/62f2d769e45043c1f262ed45babb70fe237
 
 ==See Also==
 
-* [[API reference JSON-RPC]]
 * [http://code.gogulski.com/bitcoin-php/class_bitcoin_client.html PHP BitcoinClient Class Reference]
 
 ==References==
